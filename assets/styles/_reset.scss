@@ -1,0 +1,63 @@
+/* Убираем отступы и поля у всех элементов */
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+/* Устанавливаем базовые стили для основных элементов */
+body, h1, h2, h3, h4, h5, h6, p, ul, ol, li, figure, figcaption, blockquote, dl, dt, dd {
+  margin: 0;
+  padding: 0;
+  line-height: normal;
+  letter-spacing: unset;
+}
+
+/* Обнуляем список */
+ul, ol {
+  list-style: none;
+}
+
+/* Устанавливаем наследование шрифтов для всех элементов */
+*, *::before, *::after {
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 100%;
+  line-height: 1.2;
+}
+
+/* Обеспечиваем доступность изображений */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Убираем лишние стили для таблиц */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Обеспечиваем единообразие ссылок */
+a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  -webkit-user-drag: none;
+  user-drag: none;
+  -webkit-touch-callout: none;
+  touch-callout: none;
+}
+
+/* Убираем стили форм */
+input, button, textarea, select {
+  font: inherit;
+  color: inherit;
+  background-color: unset;
+  outline: none;
+}
+
+/* Убираем внешние отступы у основных элементов */
+header, nav, section, article, aside, footer {
+  display: block;
+}

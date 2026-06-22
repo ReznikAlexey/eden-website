@@ -1,0 +1,298 @@
+{
+  "cases/allergoClinic/cover": {
+    "width": 616,
+    "height": 378
+  },
+  "cases/allergoClinic/img-1": {
+    "width": 2293,
+    "height": 2400
+  },
+  "cases/allergoClinic/img-2": {
+    "width": 2400,
+    "height": 1560
+  },
+  "cases/allergoClinic/img-3": {
+    "width": 2400,
+    "height": 1560
+  },
+  "cases/allergoClinic/img-4": {
+    "width": 2400,
+    "height": 1560
+  },
+  "cases/allergoClinic/main": {
+    "width": 2400,
+    "height": 1800
+  },
+  "cases/allergoClinic-admin/cover": {
+    "width": 616,
+    "height": 371
+  },
+  "cases/allergoClinic-admin/img-1": {
+    "width": 2400,
+    "height": 1554
+  },
+  "cases/allergoClinic-admin/img-2": {
+    "width": 2400,
+    "height": 1554
+  },
+  "cases/allergoClinic-admin/img-3": {
+    "width": 2400,
+    "height": 1554
+  },
+  "cases/allergoClinic-admin/img-4": {
+    "width": 2400,
+    "height": 1554
+  },
+  "cases/allergoClinic-admin/img-5": {
+    "width": 2400,
+    "height": 1554
+  },
+  "cases/allergoClinic-admin/img-6": {
+    "width": 2400,
+    "height": 1554
+  },
+  "cases/allergoClinic-admin/main": {
+    "width": 2400,
+    "height": 1800
+  },
+  "cases/allergoClinic-mobile/cover": {
+    "width": 616,
+    "height": 430
+  },
+  "cases/allergoClinic-mobile/img-1": {
+    "width": 1125,
+    "height": 2001
+  },
+  "cases/allergoClinic-mobile/img-2": {
+    "width": 1125,
+    "height": 2001
+  },
+  "cases/allergoClinic-mobile/img-3": {
+    "width": 899,
+    "height": 2400
+  },
+  "cases/allergoClinic-mobile/img-4": {
+    "width": 1125,
+    "height": 2127
+  },
+  "cases/allergoClinic-mobile/img-5": {
+    "width": 1107,
+    "height": 2400
+  },
+  "cases/allergoClinic-mobile/img-6": {
+    "width": 1107,
+    "height": 2400
+  },
+  "cases/allergoClinic-mobile/main": {
+    "width": 2166,
+    "height": 1626
+  },
+  "cases/feedbucks/cover": {
+    "width": 616,
+    "height": 429
+  },
+  "cases/feedbucks/img-1": {
+    "width": 568,
+    "height": 1114
+  },
+  "cases/feedbucks/img-2": {
+    "width": 828,
+    "height": 1636
+  },
+  "cases/feedbucks/img-3": {
+    "width": 848,
+    "height": 1644
+  },
+  "cases/feedbucks/img-4": {
+    "width": 868,
+    "height": 1630
+  },
+  "cases/feedbucks/main": {
+    "width": 2166,
+    "height": 1626
+  },
+  "cases/improsales/cover": {
+    "width": 616,
+    "height": 353
+  },
+  "cases/improsales/img-1": {
+    "width": 2400,
+    "height": 1263
+  },
+  "cases/improsales/img-2": {
+    "width": 2400,
+    "height": 1344
+  },
+  "cases/improsales/img-3": {
+    "width": 1808,
+    "height": 1814
+  },
+  "cases/improsales/main": {
+    "width": 2400,
+    "height": 1800
+  },
+  "cases/inser/cover": {
+    "width": 616,
+    "height": 351
+  },
+  "cases/inser/img-1": {
+    "width": 2400,
+    "height": 1237
+  },
+  "cases/inser/img-2": {
+    "width": 2400,
+    "height": 1361
+  },
+  "cases/inser/img-3": {
+    "width": 2400,
+    "height": 1370
+  },
+  "cases/inser/img-4": {
+    "width": 2400,
+    "height": 1373
+  },
+  "cases/inser/main": {
+    "width": 2400,
+    "height": 1800
+  },
+  "cases/kingSalut/cover": {
+    "width": 616,
+    "height": 430
+  },
+  "cases/kingSalut/img-1": {
+    "width": 566,
+    "height": 1570
+  },
+  "cases/kingSalut/img-2": {
+    "width": 1404,
+    "height": 1522
+  },
+  "cases/kingSalut/img-3": {
+    "width": 990,
+    "height": 1444
+  },
+  "cases/kingSalut/img-4": {
+    "width": 1376,
+    "height": 1430
+  },
+  "cases/kingSalut/main": {
+    "width": 2400,
+    "height": 1800
+  },
+  "cases/qbay/cover": {
+    "width": 616,
+    "height": 392
+  },
+  "cases/qbay/img-1": {
+    "width": 2400,
+    "height": 1548
+  },
+  "cases/qbay/img-2": {
+    "width": 1444,
+    "height": 1758
+  },
+  "cases/qbay/img-3": {
+    "width": 1622,
+    "height": 1132
+  },
+  "cases/qbay/img-4": {
+    "width": 2399,
+    "height": 1527
+  },
+  "cases/qbay/main": {
+    "width": 2400,
+    "height": 1800
+  },
+  "cases/qbay-mobile/cover": {
+    "width": 615,
+    "height": 428
+  },
+  "cases/qbay-mobile/img-1": {
+    "width": 646,
+    "height": 1406
+  },
+  "cases/qbay-mobile/img-2": {
+    "width": 456,
+    "height": 818
+  },
+  "cases/qbay-mobile/img-3": {
+    "width": 706,
+    "height": 1532
+  },
+  "cases/qbay-mobile/img-4": {
+    "width": 672,
+    "height": 1500
+  },
+  "cases/qbay-mobile/main": {
+    "width": 2166,
+    "height": 1626
+  },
+  "cases/stroyServiceDrilling/cover": {
+    "width": 616,
+    "height": 358
+  },
+  "cases/stroyServiceDrilling/img-1": {
+    "width": 2400,
+    "height": 1395
+  },
+  "cases/stroyServiceDrilling/img-2": {
+    "width": 2400,
+    "height": 1525
+  },
+  "cases/stroyServiceDrilling/img-3": {
+    "width": 2400,
+    "height": 1503
+  },
+  "cases/stroyServiceDrilling/img-4": {
+    "width": 2400,
+    "height": 1601
+  },
+  "cases/stroyServiceDrilling/img-5": {
+    "width": 2399,
+    "height": 1593
+  },
+  "cases/stroyServiceDrilling/main": {
+    "width": 2400,
+    "height": 1800
+  },
+  "cases/stroyServiceDrilling-mobile/cover": {
+    "width": 616,
+    "height": 430
+  },
+  "cases/stroyServiceDrilling-mobile/img-1": {
+    "width": 1080,
+    "height": 2400
+  },
+  "cases/stroyServiceDrilling-mobile/img-2": {
+    "width": 1080,
+    "height": 2400
+  },
+  "cases/stroyServiceDrilling-mobile/img-3": {
+    "width": 1080,
+    "height": 2400
+  },
+  "cases/stroyServiceDrilling-mobile/main": {
+    "width": 2166,
+    "height": 1626
+  },
+  "cases/vashkurs/cover": {
+    "width": 616,
+    "height": 430
+  },
+  "cases/vashkurs/img-1": {
+    "width": 1662,
+    "height": 2400
+  },
+  "cases/vashkurs/img-2": {
+    "width": 2388,
+    "height": 2400
+  },
+  "cases/vashkurs/main": {
+    "width": 2400,
+    "height": 1800
+  },
+  "welcomePage/cases-bg": {
+    "width": 1440,
+    "height": 809
+  }
+}

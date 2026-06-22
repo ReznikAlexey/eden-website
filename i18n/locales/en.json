@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "cases": "Cases",
+    "contacts": "Contacts"
+  },
+  "welcomeSection": {
+    "title": "Designing the digital future of your business",
+    "subtitle": "We create tech-driven products. \nFrom UX strategy to scalable code",
+    "btnDiscuss": "Discuss a project",
+    "btnServices": "Our services"
+  },
+  "casesPage": {
+    "title": "Our cases",
+    "subtitle": "We build tech-driven products for businesses — from UX strategy to scalable code. Every project is a unique challenge solved with attention to detail."
+  },
+  "casePage": {
+    "back": "All cases",
+    "whatWeDid": "What we did",
+    "challenge": "Challenge",
+    "solution": "Solution",
+    "result": "Result",
+    "projectFeatures": "Project features",
+    "notFound": "Case not found",
+    "discuss": "Discuss a project"
+  }
+}

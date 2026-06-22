@@ -1,75 +1,43 @@
-# Nuxt Minimal Starter
+# Eden Website
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Сайт на [Nuxt 3](https://nuxt.com).
 
-## Setup
+## Требования
 
-Make sure to install dependencies:
+- Node.js >= 20.12 (см. `scripts/patch-node-compat.cjs` — на более старых версиях `postinstall` накатывает совместимость, но рекомендуется актуальный Node)
+- npm
+
+## Установка
 
 ```bash
-# npm
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
+## Разработка
 
-Start the development server on `http://localhost:3000`:
+Запуск дев-сервера на `http://localhost:3000`:
 
 ```bash
-# npm
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
-
-Build the application for production:
+## Продакшен-сборка
 
 ```bash
-# npm
 npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
+npm run preview   # локальный просмотр собранного приложения
 ```
 
-Locally preview production build:
+## Статическая генерация
 
 ```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
+npm run generate
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+## Структура
+
+- `components/modules/` — секции страниц (главная, кейсы)
+- `components/common/` — общие UI-компоненты (кнопки, иконки, header/footer)
+- `constants/cases.js` — данные кейсов (картинки, переводы ru/kz/en)
+- `i18n/locales/` — переводы (ru, kz, en)
+- `assets/styles/` — глобальные стили (SCSS)

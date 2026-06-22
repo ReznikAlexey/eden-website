@@ -1,0 +1,48 @@
+@media (max-width: 768px) {
+  html {
+    font-size: 20px;
+  }
+  .container {
+    padding: 0 size(16px);
+  }
+  .des-none {
+    display: block;
+  }
+  .mob-none {
+    display: none;
+  }
+  .mob-column {
+    flex-direction: column;
+  }
+
+  .title-xl {
+    font-size: size(32px);
+  }
+
+  .text-s {
+    font-size: size(14px);
+  }
+  .text-xxl {
+    font-size: size(16px);
+  }
+  .text-xxxxl {
+    font-size: size(24px);
+    letter-spacing: unset;
+  }
+
+  .flex-col-mmxl {
+    row-gap: size(12px);
+  }
+  .flex-col-xl {
+    row-gap: size(16px);
+  }
+  .flex-row-m {
+    gap: size(46px);
+  }
+}
+
+@media (max-width: 568px) {
+  html {
+    font-size: 4.44vw;
+  }
+}
