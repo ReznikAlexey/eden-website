@@ -4,5 +4,5 @@ export const siteConfig = {
   title: 'Eden — аутсорс разработка',
   description:
     'Проектируем цифровое будущее вашего бизнеса. Создаем технологичные продукты — от UX-стратегии до масштабируемого кода.',
-  ogImage: '/og-image.jpg?v=2',
+  ogImage: '/og-image.jpg',
 }
