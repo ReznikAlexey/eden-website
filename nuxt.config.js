@@ -1,6 +1,8 @@
-import { defineNuxtConfig } from 'nuxt/config'
-
 export default defineNuxtConfig({
+  future: {
+    compatibilityVersion: 3,
+  },
+  compatibilityDate: '2024-11-01',
   build: {
     transpile: ["vueuc"],
   },
@@ -96,11 +98,17 @@ export default defineNuxtConfig({
   i18n: {
     strategy: "no_prefix",
     defaultLocale: "ru",
+    langDir: "locales",
     locales: [
       { code: "ru", name: "Ru", file: "ru.json" },
       { code: "kz", name: "Kz", file: "kz.json" },
       { code: "en", name: "En", file: "en.json" },
     ],
+  },
+  nitro: {
+    prerender: {
+      crawlLinks: true,
+    },
   },
   css: [
     "~/assets/styles/_reset.scss",
