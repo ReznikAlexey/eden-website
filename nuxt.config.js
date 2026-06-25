@@ -1,3 +1,7 @@
+import { siteConfig } from './constants/site.js'
+
+const ogImageUrl = `${siteConfig.url}${siteConfig.ogImage}`
+
 export default defineNuxtConfig({
   future: {
     compatibilityVersion: 3,
@@ -8,7 +12,20 @@ export default defineNuxtConfig({
   },
   app: {
     head: {
-      title: "Eden",
+      title: siteConfig.title,
+      meta: [
+        { name: 'description', content: siteConfig.description },
+        { property: 'og:title', content: siteConfig.title },
+        { property: 'og:description', content: siteConfig.description },
+        { property: 'og:image', content: ogImageUrl },
+        { property: 'og:url', content: siteConfig.url },
+        { property: 'og:type', content: 'website' },
+        { property: 'og:site_name', content: siteConfig.name },
+        { name: 'twitter:card', content: 'summary_large_image' },
+        { name: 'twitter:title', content: siteConfig.title },
+        { name: 'twitter:description', content: siteConfig.description },
+        { name: 'twitter:image', content: ogImageUrl },
+      ],
       link: [
         {
           rel: "stylesheet",
