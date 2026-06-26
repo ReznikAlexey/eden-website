@@ -102,6 +102,7 @@ defineProps({
   }
 
   .case-hero-content {
+    padding-bottom: size(20px);
     gap: size(8px);
     flex-direction: column;
     align-items: flex-start;

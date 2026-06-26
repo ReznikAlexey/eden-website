@@ -294,5 +294,21 @@
   "welcomePage/cases-bg": {
     "width": 1440,
     "height": 809
+  },
+  "cases/inser-mobile/cover": {
+    "width": 616,
+    "height": 430
+  },
+  "cases/inser-mobile/main": {
+    "width": 2166,
+    "height": 1626
+  },
+  "cases/inser-mobile/img-1": {
+    "width": 1080,
+    "height": 2400
+  },
+  "cases/inser-mobile/img-2": {
+    "width": 1080,
+    "height": 2400
   }
 }

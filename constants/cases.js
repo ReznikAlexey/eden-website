@@ -38,6 +38,12 @@ import inserImg2 from '~/assets/images/cases/inser/img-2.webp'
 import inserImg3 from '~/assets/images/cases/inser/img-3.webp'
 import inserImg4 from '~/assets/images/cases/inser/img-4.webp'
 
+//inser mobile
+import inserCoverM from '~/assets/images/cases/inser-mobile/cover.webp'
+import inserMainM from '~/assets/images/cases/inser-mobile/main.webp'
+import inserImg1M from '~/assets/images/cases/inser-mobile/img-1.webp'
+import inserImg2M from '~/assets/images/cases/inser-mobile/img-2.webp'
+
 //stroyServiceDrilling
 import stroyServiceDrillingCover from '~/assets/images/cases/stroyServiceDrilling/cover.webp'
 import stroyServiceDrillingMain from '~/assets/images/cases/stroyServiceDrilling/main.webp'
@@ -110,19 +116,19 @@ export const CASES = [
     mainImg: img(qbayMain, 'cases/qbay/main'),
     images: [img(qbayImg1, 'cases/qbay/img-1'), img(qbayImg2, 'cases/qbay/img-2'), img(qbayImg3, 'cases/qbay/img-3'), img(qbayImg4, 'cases/qbay/img-4')],
     ru: {
-      title: 'Qbay',
+      title: 'Qbay сайт',
       description: 'E-commerce стартап (маркетплейс)',
       challenge: 'Реализовать базовый функционал платформы',
       solution: 'Разработали ключевые модули маркетплейса: управление товарами, пользователями и заказами',
     },
     kz: {
-      title: 'Qbay',
+      title: 'Qbay сайты',
       description: 'E-commerce стартап (маркетплейс)',
       challenge: 'Платформаның негізгі функционалын іске асыру',
       solution: 'Маркетплейстің негізгі модульдерін әзірледік: тауарларды, пайдаланушыларды және тапсырыстарды басқару',
     },
     en: {
-      title: 'Qbay',
+      title: 'Qbay website',
       description: 'E-commerce startup (marketplace)',
       challenge: 'Implement the platform\'s core functionality',
       solution: 'Developed key marketplace modules: product, user, and order management',
@@ -136,19 +142,19 @@ export const CASES = [
     images: [img(qbayImg1M, 'cases/qbay-mobile/img-1'), img(qbayImg2M, 'cases/qbay-mobile/img-2'), img(qbayImg3M, 'cases/qbay-mobile/img-3'), img(qbayImg4M, 'cases/qbay-mobile/img-4')],
     imagesPerSlide: 2,
     ru: {
-      title: 'Qbay',
+      title: 'Qbay приложение',
       description: 'E-commerce стартап (маркетплейс)',
       challenge: 'Реализовать базовый функционал платформы',
       solution: 'Разработали ключевые модули маркетплейса: управление товарами, пользователями и заказами',
     },
     kz: {
-      title: 'Qbay',
+      title: 'Qbay қолданбасы',
       description: 'E-commerce стартап (маркетплейс)',
       challenge: 'Платформаның негізгі функционалын іске асыру',
       solution: 'Маркетплейстің негізгі модульдерін әзірледік: тауарларды, пайдаланушыларды және тапсырыстарды басқару',
     },
     en: {
-      title: 'Qbay',
+      title: 'Qbay app',
       description: 'E-commerce startup (marketplace)',
       challenge: 'Implement the platform\'s core functionality',
       solution: 'Developed key marketplace modules: product, user, and order management',
@@ -161,19 +167,19 @@ export const CASES = [
     mainImg: img(kingSalutMain, 'cases/kingSalut/main'),
     images: [img(kingSalutImg1, 'cases/kingSalut/img-4'), img(kingSalutImg2, 'cases/kingSalut/img-2'), img(kingSalutImg3, 'cases/kingSalut/img-3'), img(kingSalutImg4, 'cases/kingSalut/img-1')],
     ru: {
-      title: 'KingSalut',
+      title: 'KingSalut сайт',
       description: 'Розничная продажа салютов (офлайн + онлайн)',
       challenge: 'Автоматизировать продажи и консультации клиентов',
       solution: 'Разработали WhatsApp-бота для консультации клиентов <br> Создали сайт с возможностью оформления заказов <br> Интегрировали систему с «МойСклад»',
     },
     kz: {
-      title: 'KingSalut',
+      title: 'KingSalut сайты',
       description: 'Салют бұйымдарын бөлшек сату (офлайн + онлайн)',
       challenge: 'Сатуды және клиенттермен консультацияны автоматтандыру',
       solution: 'Клиенттермен кеңесу үшін WhatsApp-бот әзірледік <br> Тапсырыс беруге мүмкіндігі бар сайт жасадық <br> Жүйені «МойСклад»-пен біріктірдік',
     },
     en: {
-      title: 'KingSalut',
+      title: 'KingSalut website',
       description: 'Retail sale of fireworks (offline + online)',
       challenge: 'Automate sales and customer consultations',
       solution: 'Developed a WhatsApp bot for customer consultations <br> Built a website with order placement functionality <br> Integrated the system with "MoySklad"',
@@ -187,19 +193,19 @@ export const CASES = [
     images: [img(feedbucksImg1, 'cases/feedbucks/img-1'), img(feedbucksImg2, 'cases/feedbucks/img-2'), img(feedbucksImg3, 'cases/feedbucks/img-3'), img(feedbucksImg4, 'cases/feedbucks/img-4')],
     imagesPerSlide: 2,
     ru: {
-      title: 'FeedBucks',
+      title: 'FeedBucks приложение',
       description: 'Стартап в сфере обратной связи с крипто-вознаграждением',
       challenge: 'Создать систему сбора отзывов от клиентов крупных компаний',
       solution: 'Разработали платформу, где пользователи оставляют обратную связь и получают криптовалюту в качестве награды',
     },
     kz: {
-      title: 'FeedBucks',
+      title: 'FeedBucks қолданбасы',
       description: 'Крипто-сыйақысы бар кері байланыс саласындағы стартап',
       challenge: 'Ірі компаниялардың клиенттерінен пікір жинау жүйесін құру',
       solution: 'Пайдаланушылар кері байланыс қалдырып, сыйақы ретінде криптовалюта алатын платформа әзірледік',
     },
     en: {
-      title: 'FeedBucks',
+      title: 'FeedBucks app',
       description: 'A startup in the feedback space with crypto rewards',
       challenge: 'Build a system for collecting feedback from large companies\' customers',
       solution: 'Developed a platform where users leave feedback and receive cryptocurrency as a reward',
@@ -212,19 +218,45 @@ export const CASES = [
     mainImg: img(inserMain, 'cases/inser/main'),
     images: [img(inserImg1, 'cases/inser/img-1'), img(inserImg2, 'cases/inser/img-2'), img(inserImg3, 'cases/inser/img-3'), img(inserImg4, 'cases/inser/img-4')],
     ru: {
-      title: 'ИНСЕР',
+      title: 'ИНСЕР админка',
       description: 'Сервисное обслуживание АЗС',
       challenge: 'Автоматизировать работу с заявками и взаимодействие между участниками процесса',
       solution: 'Система обработки заявок <br> Административная платформа для сотрудников <br> Интерфейс для сотрудников АЗС <br> Мобильное приложение для сотрудников Инсер',
     },
     kz: {
-      title: 'ИНСЕР',
+      title: 'ИНСЕР әкімшілік панелі',
       description: 'АЗС-ты сервистік қызмет көрсету',
       challenge: 'Өтінімдермен жұмысты және процесс қатысушылары арасындағы өзара әрекеттестікті автоматтандыру',
       solution: 'Өтінімдерді өңдеу жүйесі <br> Қызметкерлер үшін әкімшілік платформа <br> АЗС қызметкерлері үшін интерфейс <br> Инсер қызметкерлеріне арналған мобильді қолданба',
     },
     en: {
-      title: 'INSER',
+      title: 'INSER admin panel',
+      description: 'Gas station service maintenance',
+      challenge: 'Automate request processing and interaction between process participants',
+      solution: 'Request processing system <br> Administrative platform for staff <br> Interface for gas station staff <br> Mobile app for Inser employees',
+    },
+  },
+  {
+    id: 41,
+    slug: 'inser-mobile',
+    image: img(inserCoverM, 'cases/inser-mobile/cover'),
+    mainImg: img(inserMainM, 'cases/inser-mobile/main'),
+    images: [img(inserImg1M, 'cases/inser-mobile/img-1'), img(inserImg2M, 'cases/inser-mobile/img-2')],
+    imagesPerSlide: 2,
+    ru: {
+      title: 'ИНСЕР приложение',
+      description: 'Сервисное обслуживание АЗС',
+      challenge: 'Автоматизировать работу с заявками и взаимодействие между участниками процесса',
+      solution: 'Система обработки заявок <br> Административная платформа для сотрудников <br> Интерфейс для сотрудников АЗС <br> Мобильное приложение для сотрудников Инсер',
+    },
+    kz: {
+      title: 'ИНСЕР қолданбасы',
+      description: 'АЗС-ты сервистік қызмет көрсету',
+      challenge: 'Өтінімдермен жұмысты және процесс қатысушылары арасындағы өзара әрекеттестікті автоматтандыру',
+      solution: 'Өтінімдерді өңдеу жүйесі <br> Қызметкерлер үшін әкімшілік платформа <br> АЗС қызметкерлері үшін интерфейс <br> Инсер қызметкерлеріне арналған мобильді қолданба',
+    },
+    en: {
+      title: 'INSER app',
       description: 'Gas station service maintenance',
       challenge: 'Automate request processing and interaction between process participants',
       solution: 'Request processing system <br> Administrative platform for staff <br> Interface for gas station staff <br> Mobile app for Inser employees',
@@ -237,19 +269,19 @@ export const CASES = [
     mainImg: img(stroyServiceDrillingMain, 'cases/stroyServiceDrilling/main'),
     images: [img(stroyServiceDrillingImg1, 'cases/stroyServiceDrilling/img-1'), img(stroyServiceDrillingImg2, 'cases/stroyServiceDrilling/img-2'), img(stroyServiceDrillingImg3, 'cases/stroyServiceDrilling/img-3'), img(stroyServiceDrillingImg4, 'cases/stroyServiceDrilling/img-4'), img(stroyServiceDrillingImg5, 'cases/stroyServiceDrilling/img-5')],
     ru: {
-      title: 'StroyServiceDrilling',
+      title: 'StroyServiceDrilling админка',
       description: 'Строительная компания',
       challenge: 'Автоматизировать строительные процессы',
       solution: 'Разрабатываем административную платформу и мобильное приложение для управления деятельностью',
     },
     kz: {
-      title: 'StroyServiceDrilling',
+      title: 'StroyServiceDrilling әкімшілік панелі',
       description: 'Құрылыс компаниясы',
       challenge: 'Құрылыс процестерін автоматтандыру',
       solution: 'Қызметті басқаруға арналған әкімшілік платформа мен мобильді қолданба әзірлеп жатырмыз',
     },
     en: {
-      title: 'StroyServiceDrilling',
+      title: 'StroyServiceDrilling admin panel',
       description: 'Construction company',
       challenge: 'Automate construction processes',
       solution: 'We are developing an administrative platform and a mobile app for managing operations',
@@ -263,19 +295,19 @@ export const CASES = [
     images: [img(stroyServiceDrillingImg1M, 'cases/stroyServiceDrilling-mobile/img-1'), img(stroyServiceDrillingImg2M, 'cases/stroyServiceDrilling-mobile/img-2'), img(stroyServiceDrillingImg3M, 'cases/stroyServiceDrilling-mobile/img-3')],
     imagesPerSlide: 2,
     ru: {
-      title: 'StroyServiceDrilling',
+      title: 'StroyServiceDrilling приложение',
       description: 'Строительная компания',
       challenge: 'Автоматизировать строительные процессы',
       solution: 'Разрабатываем административную платформу и мобильное приложение для управления деятельностью',
     },
     kz: {
-      title: 'StroyServiceDrilling',
+      title: 'StroyServiceDrilling қолданбасы',
       description: 'Құрылыс компаниясы',
       challenge: 'Құрылыс процестерін автоматтандыру',
       solution: 'Қызметті басқаруға арналған әкімшілік платформа мен мобильді қолданба әзірлеп жатырмыз',
     },
     en: {
-      title: 'StroyServiceDrilling',
+      title: 'StroyServiceDrilling app',
       description: 'Construction company',
       challenge: 'Automate construction processes',
       solution: 'We are developing an administrative platform and a mobile app for managing operations',
@@ -288,19 +320,19 @@ export const CASES = [
     mainImg: img(vashkursMain, 'cases/vashkurs/main'),
     images: [img(vashkursImg1, 'cases/vashkurs/img-1'), img(vashkursImg2, 'cases/vashkurs/img-2')],
     ru: {
-      title: 'Vashkurs.kz',
+      title: 'Vashkurs.kz сайт',
       description: 'Система онлайн-трейдинга валют',
       challenge: 'Обновить устаревший интерфейс и улучшить UX платформы',
       solution: 'Провели полный редизайн системы, упростили пользовательские сценарии и повысили удобство работы с курсами валют',
     },
     kz: {
-      title: 'Vashkurs.kz',
+      title: 'Vashkurs.kz сайты',
       description: 'Онлайн валюта трейдингі жүйесі',
       challenge: 'Ескірген интерфейсті жаңарту және платформаның UX-ін жақсарту',
       solution: 'Жүйенің толық қайта дизайнын жүргіздік, пайдаланушы сценарийлерін жеңілдеттік және валюта курстарымен жұмыс істеу ыңғайлылығын арттырдық',
     },
     en: {
-      title: 'Vashkurs.kz',
+      title: 'Vashkurs.kz website',
       description: 'Online currency trading system',
       challenge: 'Update the outdated interface and improve the platform\'s UX',
       solution: 'Carried out a complete redesign of the system, simplified user flows, and improved the convenience of working with exchange rates',
@@ -313,19 +345,19 @@ export const CASES = [
     mainImg: img(allergoClinicMain, 'cases/allergoClinic/main'),
     images: [img(allergoClinicImg1, 'cases/allergoClinic/img-1'), img(allergoClinicImg2, 'cases/allergoClinic/img-2'), img(allergoClinicImg3, 'cases/allergoClinic/img-3'), img(allergoClinicImg4, 'cases/allergoClinic/img-4')],
     ru: {
-      title: 'Allergo Clinic',
+      title: 'Allergo Clinic сайт',
       description: 'Аллергологический медицинский центр',
       challenge: 'Автоматизировать внутренние процессы и улучшить взаимодействие с клиентами',
       solution: 'Разработали административную платформу, мобильное приложение и клиентский сайт',
     },
     kz: {
-      title: 'Allergo Clinic',
+      title: 'Allergo Clinic сайты',
       description: 'Аллергологиялық медициналық орталық',
       challenge: 'Ішкі процестерді автоматтандыру және клиенттермен өзара әрекеттестікті жақсарту',
       solution: 'Әкімшілік платформа, мобильді қолданба және клиенттік сайт әзірледік',
     },
     en: {
-      title: 'Allergo Clinic',
+      title: 'Allergo Clinic website',
       description: 'Allergology medical center',
       challenge: 'Automate internal processes and improve client interaction',
       solution: 'Developed an administrative platform, a mobile app, and a client website',
@@ -338,19 +370,19 @@ export const CASES = [
     mainImg: img(allergoClinicMainA, 'cases/allergoClinic-admin/main'),
     images: [img(allergoClinicImg1A, 'cases/allergoClinic-admin/img-1'), img(allergoClinicImg2A, 'cases/allergoClinic-admin/img-2'), img(allergoClinicImg3A, 'cases/allergoClinic-admin/img-3'), img(allergoClinicImg4A, 'cases/allergoClinic-admin/img-4'), img(allergoClinicImg5A, 'cases/allergoClinic-admin/img-5'), img(allergoClinicImg6A, 'cases/allergoClinic-admin/img-6')],
     ru: {
-      title: 'Allergo Clinic',
+      title: 'Allergo Clinic админка',
       description: 'Аллергологический медицинский центр',
       challenge: 'Автоматизировать внутренние процессы и улучшить взаимодействие с клиентами',
       solution: 'Разработали административную платформу, мобильное приложение и клиентский сайт',
     },
     kz: {
-      title: 'Allergo Clinic',
+      title: 'Allergo Clinic әкімшілік панелі',
       description: 'Аллергологиялық медициналық орталық',
       challenge: 'Ішкі процестерді автоматтандыру және клиенттермен өзара әрекеттестікті жақсарту',
       solution: 'Әкімшілік платформа, мобильді қолданба және клиенттік сайт әзірледік',
     },
     en: {
-      title: 'Allergo Clinic',
+      title: 'Allergo Clinic admin panel',
       description: 'Allergology medical center',
       challenge: 'Automate internal processes and improve client interaction',
       solution: 'Developed an administrative platform, a mobile app, and a client website',
@@ -364,19 +396,19 @@ export const CASES = [
     images: [img(allergoClinicImg1M, 'cases/allergoClinic-mobile/img-1'), img(allergoClinicImg2M, 'cases/allergoClinic-mobile/img-2'), img(allergoClinicImg3M, 'cases/allergoClinic-mobile/img-3'), img(allergoClinicImg4M, 'cases/allergoClinic-mobile/img-4'), img(allergoClinicImg5M, 'cases/allergoClinic-mobile/img-5'), img(allergoClinicImg6M, 'cases/allergoClinic-mobile/img-6')],
     imagesPerSlide: 2,
     ru: {
-      title: 'Allergo Clinic',
+      title: 'Allergo Clinic приложение',
       description: 'Аллергологический медицинский центр',
       challenge: 'Автоматизировать внутренние процессы и улучшить взаимодействие с клиентами',
       solution: 'Разработали административную платформу, мобильное приложение и клиентский сайт',
     },
     kz: {
-      title: 'Allergo Clinic',
+      title: 'Allergo Clinic қолданбасы',
       description: 'Аллергологиялық медициналық орталық',
       challenge: 'Ішкі процестерді автоматтандыру және клиенттермен өзара әрекеттестікті жақсарту',
       solution: 'Әкімшілік платформа, мобильді қолданба және клиенттік сайт әзірледік',
     },
     en: {
-      title: 'Allergo Clinic',
+      title: 'Allergo Clinic app',
       description: 'Allergology medical center',
       challenge: 'Automate internal processes and improve client interaction',
       solution: 'Developed an administrative platform, a mobile app, and a client website',
@@ -389,19 +421,19 @@ export const CASES = [
     mainImg: img(improsalesMain, 'cases/improsales/main'),
     images: [img(improsalesImg1, 'cases/improsales/img-1'), img(improsalesImg2, 'cases/improsales/img-2'), img(improsalesImg3, 'cases/improsales/img-3')],
     ru: {
-      title: 'Improsales',
+      title: 'Improsales админка',
       description: 'Сервис для построения и оптимизации отдела продаж',
       challenge: 'Ускорить и автоматизировать контроль качества работы менеджеров',
       solution: 'Разрабатываем систему речевой аналитики: <br> ИИ анализирует переписки и звонки <br> Автоматически оценивает работу менеджеров',
     },
     kz: {
-      title: 'Improsales',
+      title: 'Improsales әкімшілік панелі',
       description: 'Сату бөлімін құру және оңтайландыруға арналған сервис',
       challenge: 'Менеджерлердің жұмыс сапасын бақылауды жылдамдату және автоматтандыру',
       solution: 'Сөйлеу аналитикасы жүйесін әзірлеп жатырмыз: <br> ЖИ хат-хабарлар мен қоңырауларды талдайды <br> Менеджерлердің жұмысын автоматты түрде бағалайды',
     },
     en: {
-      title: 'Improsales',
+      title: 'Improsales admin panel',
       description: 'A service for building and optimizing sales departments',
       challenge: 'Speed up and automate quality control of managers\' work',
       solution: 'We are developing a speech analytics system: <br> AI analyzes chats and calls <br> Automatically evaluates managers\' performance',
