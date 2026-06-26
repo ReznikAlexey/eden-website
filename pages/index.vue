@@ -1,4 +1,5 @@
 <script setup>
+usePageSeo()
 </script>
 
 <template>

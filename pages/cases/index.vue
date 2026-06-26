@@ -4,8 +4,10 @@ import { CASES } from '~/constants/cases'
 const { t, locale } = useI18n()
 const router = useRouter()
 
-useHead({
+usePageSeo({
   title: computed(() => `${t('casesPage.title')} — Eden`),
+  description: computed(() => t('casesPage.subtitle')),
+  path: '/cases',
 })
 
 function navigateToCase(slug) {

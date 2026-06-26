@@ -12,8 +12,10 @@ if (!caseData) {
 
 const content = computed(() => caseData[locale.value] || caseData.ru)
 
-useHead({
+usePageSeo({
   title: computed(() => `${content.value.title} — Eden`),
+  description: computed(() => content.value.description),
+  path: computed(() => `/cases/${route.params.slug}`),
 })
 </script>
 

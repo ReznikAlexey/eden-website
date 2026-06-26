@@ -1,12 +1,34 @@
-import { defineNuxtConfig } from 'nuxt/config'
+import { siteConfig } from './constants/site.js'
+
+const ogImageUrl = `${siteConfig.url}${siteConfig.ogImage}`
 
 export default defineNuxtConfig({
+  future: {
+    compatibilityVersion: 3,
+  },
+  compatibilityDate: '2024-11-01',
   build: {
     transpile: ["vueuc"],
   },
   app: {
     head: {
-      title: "Eden",
+      title: siteConfig.title,
+      meta: [
+        { name: 'description', content: siteConfig.description },
+        { property: 'og:title', content: siteConfig.title },
+        { property: 'og:description', content: siteConfig.description },
+        { property: 'og:image', content: ogImageUrl },
+        { property: 'og:image:width', content: '1200' },
+        { property: 'og:image:height', content: '630' },
+        { property: 'og:image:type', content: 'image/jpeg' },
+        { property: 'og:url', content: siteConfig.url },
+        { property: 'og:type', content: 'website' },
+        { property: 'og:site_name', content: siteConfig.name },
+        { name: 'twitter:card', content: 'summary_large_image' },
+        { name: 'twitter:title', content: siteConfig.title },
+        { name: 'twitter:description', content: siteConfig.description },
+        { name: 'twitter:image', content: ogImageUrl },
+      ],
       link: [
         {
           rel: "stylesheet",
@@ -96,11 +118,17 @@ export default defineNuxtConfig({
   i18n: {
     strategy: "no_prefix",
     defaultLocale: "ru",
+    langDir: "locales",
     locales: [
       { code: "ru", name: "Ru", file: "ru.json" },
       { code: "kz", name: "Kz", file: "kz.json" },
       { code: "en", name: "En", file: "en.json" },
     ],
+  },
+  nitro: {
+    prerender: {
+      crawlLinks: true,
+    },
   },
   css: [
     "~/assets/styles/_reset.scss",
