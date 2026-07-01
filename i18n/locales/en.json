@@ -3,13 +3,24 @@
     "home": "Home",
     "about": "About",
     "cases": "Cases",
-    "contacts": "Contacts"
+    "contacts": "Contacts",
+    "services": "Services"
   },
   "welcomeSection": {
     "title": "Designing the digital future of your business",
     "subtitle": "We create tech-driven products. \nFrom UX strategy to scalable code",
     "btnDiscuss": "Discuss a project",
     "btnServices": "Our services"
+  },
+  "organizationsSection": {
+    "title": "We build tech-driven solutions trusted by leading organizations"
+  },
+  "weProvideSection": {
+    "title": "We provide"
+  },
+  "footer": {
+    "description": "Tech-driven solutions for \ncomplex challenges. From strategy to code",
+    "copyright": "© 2026 Eden. All rights reserved."
   },
   "casesPage": {
     "title": "Our cases",
@@ -24,5 +35,9 @@
     "projectFeatures": "Project features",
     "notFound": "Case not found",
     "discuss": "Discuss a project"
+  },
+  "homeSeo": {
+    "title": "Eden — outsourced development",
+    "description": "Designing the digital future of your business. We create tech-driven products — from UX strategy to scalable code."
   }
 }

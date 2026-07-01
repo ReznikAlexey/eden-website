@@ -1,4 +1,6 @@
 <script setup>
+const { t } = useI18n()
+
 const clients = ['quick-money', 'freedom-credit', 'alfa-bank', 'bi-group', 'freedom-bank', 'qanat', 'tenge-da']
 const loopClients = [...clients, ...clients]
 
@@ -12,7 +14,7 @@ onMounted(() => observe(contentRef.value, wrapperRef.value))
   <section class="organizations-section">
     <div class="container">
       <div ref="contentRef" class="organizations-content">
-        <p class="text-xxxxl text-c">Разрабатываем технологичные решения, которым доверяют ведущие организации</p>
+        <p class="text-xxxxl text-c">{{ t('organizationsSection.title') }}</p>
       </div>
     </div>
     <div v-if="false" ref="wrapperRef" class="organizations-wrapper">

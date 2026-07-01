@@ -1,17 +1,18 @@
 <template>
   <nav class="bottom-menu">
     <div class="bottom-menu__links">
-      <a class="bottom-menu__link" href="#services" @click.prevent="scrollTo('#services')">Услуги</a>
-      <a class="bottom-menu__link" href="#cases" @click.prevent="scrollTo('#cases')">Наши кейсы</a>
+      <a class="bottom-menu__link" href="#services" @click.prevent="scrollTo('#services')">{{ t('nav.services') }}</a>
+      <a class="bottom-menu__link" href="#cases" @click.prevent="scrollTo('#cases')">{{ t('casesPage.title') }}</a>
     </div>
     <span class="bottom-menu__divider" />
-    <button class="bottom-menu__btn" @click="openWhatsapp">Обсудить проект</button>
+    <button class="bottom-menu__btn" @click="openWhatsapp">{{ t('welcomeSection.btnDiscuss') }}</button>
   </nav>
 </template>
 
 <script setup>
 import { useWhatsapp } from '~/composables/useWhatsapp'
 
+const { t } = useI18n()
 const { openWhatsapp } = useWhatsapp()
 
 function scrollTo(hash) {

@@ -4,14 +4,14 @@
       <div class="footer-top">
         <div class="footer-content">
           <FooterBlock title="Eden">
-            <p class="text-s color-lightGrey2">Технологичные решения для <br> сложных задач. От стратегии до кода</p>
+            <p class="text-s color-lightGrey2 a-pre-line">{{ t('footer.description') }}</p>
           </FooterBlock>
-          <FooterBlock title="Услуги">
+          <FooterBlock :title="t('nav.services')">
             <div class="footer-grid">
-              <p v-for="item in services" class="text-s color-lightGrey2 white-space-nowrap">{{item}}</p>
+              <p v-for="item in services" :key="item" class="text-s color-lightGrey2 white-space-nowrap">{{item}}</p>
             </div>
           </FooterBlock>
-          <FooterBlock title="Contact">
+          <FooterBlock :title="t('nav.contacts')">
             <div class="flex-col-ms">
               <div class="flex-row-ms text-s color-lightGrey2 flex-align-center">
                 <Icon name="phone" class="mob-s"/>
@@ -33,7 +33,7 @@
       </div>
       <div class="footer-bottom">
         <div class="footer-content">
-          <p class="text-xs color-lightGrey2">© 2026 Eden. All rights reserved.</p>
+          <p class="text-xs color-lightGrey2">{{ t('footer.copyright') }}</p>
         </div>
       </div>
     </div>
@@ -42,8 +42,11 @@
 
 <script setup>
 import { PHONE, MAIL } from '~/constants/contacts'
+import { FOOTER_SERVICES } from '~/constants/services'
 
-const services = ['Веб разработка', 'UX/UI design', 'Написание ТЗ', 'Мобильная разработка', 'Техническая поддержка', 'Сбор и анализ требований']
+const { t, locale } = useI18n()
+
+const services = computed(() => FOOTER_SERVICES[locale.value] || FOOTER_SERVICES.ru)
 </script>
 
 <style lang="scss" scoped>

@@ -6,7 +6,7 @@ import 'swiper/css/effect-coverflow'
 import { CASES } from '~/constants/cases'
 
 const router = useRouter()
-const { locale } = useI18n()
+const { t, locale } = useI18n()
 
 const swiperRef = ref(null)
 
@@ -32,7 +32,7 @@ const cases = CASES
 <template>
   <section id="cases" class="cases-section">
     <div class="container">
-      <h2 class="title-xl text-c">Наши кейсы</h2>
+      <h2 class="title-xl text-c">{{ t('casesPage.title') }}</h2>
     </div>
     <div class="cases-slider-wrapper">
 <!--      effect="coverflow"-->
@@ -90,7 +90,7 @@ const cases = CASES
           </button>
         </div>
         <Button
-            buttonText="Все кейсы"
+            :buttonText="t('casePage.back')"
             buttonType="white"
             size="l"
             @click="navigateTo('/cases')"

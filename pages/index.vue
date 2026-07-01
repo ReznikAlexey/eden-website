@@ -1,5 +1,10 @@
 <script setup>
-usePageSeo()
+const { t } = useI18n()
+
+usePageSeo({
+  title: computed(() => t('homeSeo.title')),
+  description: computed(() => t('homeSeo.description')),
+})
 </script>
 
 <template>
