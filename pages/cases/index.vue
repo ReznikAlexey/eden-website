@@ -197,12 +197,13 @@ function navigateToCase(slug) {
   }
 
   .cases-grid {
+    padding: 0 size(4px);
     grid-template-columns: 1fr;
-    gap: size(16px);
+    gap: size(24px);
   }
 
   .case-card {
-    border-radius: size(32px);
+    border-radius: size(12px);
 
     &__plate {
       padding: size(12px);

@@ -207,10 +207,13 @@ const cases = CASES
   .case-title {
     font-size: size(18px);
   }
+  .cases-nav {
+    gap: size(8px);
+  }
   .cases-nav-btn {
-    width: size(60px);
-    height: size(48px);
-    border-radius: size(24px);
+    width: size(72px);
+    height: size(56px);
+    border-radius: size(38px);
     .material-symbols-rounded {
       font-size: size(36px);
     }

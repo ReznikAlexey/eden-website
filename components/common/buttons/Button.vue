@@ -83,7 +83,7 @@ const props = defineProps({
   .main-button {
     font-size: size(16px);
     &.size-l {
-      padding: size(16px) size(16px);
+      padding: size(14px) size(16px);
       min-height: size(56px);
       font-size: size(16px);
     }

@@ -34,7 +34,7 @@ onMounted(() => observe(contentRef.value, wrapperRef.value))
 <style lang="scss" scoped>
 .organizations-section {
   margin-top: size(-90px);
-  padding: size(140px) 0 size(210px);
+  padding: size(140px) 0;
   position: relative;
   display: flex;
   flex-direction: column;
@@ -131,7 +131,7 @@ onMounted(() => observe(contentRef.value, wrapperRef.value))
 @media (max-width: 768px) {
   .organizations-section {
     margin-top: size(-32px);
-    padding: size(37px) 0 size(82px);
+    padding: size(50px) 0;
     gap: size(64px);
     border-radius: size(32px) size(32px) 0 0;
   }

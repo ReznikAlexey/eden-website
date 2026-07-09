@@ -75,11 +75,16 @@ onBeforeUnmount(() => {
             <Swiper
               :direction="thumbDirection"
               slides-per-view="auto"
-              :space-between="16"
+              :space-between="8"
               :watch-slides-progress="true"
               :slide-to-clicked-slide="true"
               @swiper="setThumbsSwiper"
               class="thumbs-swiper"
+              :breakpoints="{
+                768: {
+                  spaceBetween: 16,
+                }
+              }"
             >
               <SwiperSlide
                 v-for="(group, i) in groupedImages"
@@ -146,6 +151,7 @@ onBeforeUnmount(() => {
     display: flex;
     align-items: center;
     justify-content: center;
+    height: auto;
   }
 }
 
@@ -189,13 +195,12 @@ onBeforeUnmount(() => {
   flex-shrink: 0;
   display: flex;
   flex-direction: column;
-  gap: size(20px);
+  gap: size(16px);
   height: size(787px);
 }
 
 .thumbs-swiper {
   margin: 0;
-  flex: 1;
   min-height: 0;
 }
 
@@ -205,6 +210,9 @@ onBeforeUnmount(() => {
   cursor: pointer;
   border-radius: size(10px);
   overflow: hidden;
+  &:last-child {
+    margin-bottom: 0 !important;
+  }
   &.thumb-slide-group {
     display: flex;
     gap: size(4px);
@@ -273,14 +281,20 @@ onBeforeUnmount(() => {
 }
 
 @media (max-width: 768px) {
+  .main-swiper {
+    height: 100%;
+  }
+
   .case-gallery {
     margin-top: 0;
     padding-top: size(16px);
     padding-bottom: size(60px);
     border-radius: size(32px);
+    overflow: hidden;
   }
 
   .case-gallery-inner {
+    padding: 0 size(4px);
     flex-direction: column;
   }
 
@@ -296,10 +310,9 @@ onBeforeUnmount(() => {
   }
 
   .thumbs-swiper {
-    margin: 0 size(-16px);
-    flex: 1;
     min-width: 0;
     height: size(100px);
+    overflow: unset;
   }
 
   .thumb-slide {
