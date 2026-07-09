@@ -144,7 +144,6 @@ onBeforeUnmount(() => {
 }
 
 .case-gallery-main {
-  flex: 1;
   min-width: 0;
   height: size(787px);
   .swiper-slide {
@@ -158,6 +157,7 @@ onBeforeUnmount(() => {
 .main-swiper {
   height: 100%;
   overflow: hidden;
+  border-radius: size(16px);
 }
 
 .main-img-group {
@@ -170,12 +170,10 @@ onBeforeUnmount(() => {
 }
 
 .main-img {
-  height: fit-content;
-  width: fit-content;
-  max-height: 100%;
-  max-width:  100%;
+  height: 100%;
+  width:  100%;
   overflow: hidden;
-  object-fit: contain;
+  object-fit: cover;
   display: block;
   border-radius: size(16px);
 }
