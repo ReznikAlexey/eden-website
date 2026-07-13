@@ -478,6 +478,11 @@ const leftBars = [
     left: -90vw;
     top: 40%;
     height: 120vw;
+    background: linear-gradient(344deg,#F54900 28%, rgba(0, 0, 0, 1) 78%);
+    filter: blur(70px);
+  }
+  .blob-inner--1 {
+    display: none;
   }
 }
 
